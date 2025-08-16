@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "group_00000",
+    "topic": "About eSewa",
+    "answer": "eSewa is a digital payment gateway which can be used for making payments, fund transfer and other additional services integrated with it.",
+    "question_variants": [
+      "What is eSewa all about?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00001",
+    "topic": "About eSewa",
+    "answer": "eSewa is a leading digital wallet of Nepal with 9.5 million+ happy users.",
+    "question_variants": [
+      "What is eSewa?",
+      "How many customers do you have?",
+      "How many users do you have?",
+      "How many users do esewa have?",
+      "How many customers do esewa have?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00002",
+    "topic": "About eSewa",
+    "answer": "Yes, your password and MPIN should never be shared with anyone.\nThis is important for your security.",
+    "question_variants": [
+      "Are there any security concerns with eSewa?",
+      "Should I share my password?",
+      "Can I share my MPIN?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00003",
+    "topic": "About eSewa",
+    "answer": "Yes, eSewa is a secure payment gateway.",
+    "question_variants": [
+      "Can eSewa be considered secure?",
+      "Is eSewa safe to use?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00004",
+    "topic": "About eSewa",
+    "answer": "eSewa is a digital payment gateway designed to provide a secure and convenient way to make digital payments.",
+    "question_variants": [
+      "Can you describe eSewa and its purpose?",
+      "Can you give a short explanation of eSewa?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00005",
+    "topic": "About eSewa",
+    "answer": "Sure, can you specify what exactly you want to know?",
+    "question_variants": [
+      "Can you discuss recent features added to eSewa?",
+      "What's new in eSewa?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00006",
+    "topic": "eSewa_Offers",
+    "answer": "As we celebrate 16 amazing years of eSewa,\nwe want to thank our valued users with a special reward.\nPlease visit our blog for more details: https://blog.esewa.com.np/\nNote: All eSewa offers are for users who have completed their KYC verification.\nIf you haven't done it yet, please verify now to enjoy all the offers.",
+    "question_variants": [
+      "What are the Anniversary Offer?",
+      "Is there any offer for eSewa's anniversary?",
+      "Tell me about current eSewa offer"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00007",
+    "topic": "About eSewa",
+    "answer": "Yes, eSewa is a subsidiary of F1Soft International, a leading FinTech company in Nepal.",
+    "question_variants": [
+      "Is eSewa owned by F1Soft?",
+      "Is eSewa part of F1Soft International?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00008",
+    "topic": "About eSewa",
+    "answer": "Mr. Biswas Dhakal is a Founder and Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Biswas Dhakal?",
+      "Founder of eSewa?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00009",
+    "topic": "About eSewa",
+    "answer": "Mr. Asgar Ali was an Ex-Chairman, Founder, and Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Asgar Ali?",
+      "Founder Asgar Ali"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00010",
+    "topic": "About eSewa",
+    "answer": "Mr. Subash Sharma is a Board Member, Founder, and Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Subash Sharma?",
+      "Founder Subash Sharma"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00011",
+    "topic": "About eSewa",
+    "answer": "Mr. Sambhav Sirohiya was a Board Member and is a Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Sambhav Sirohiya?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00012",
+    "topic": "About eSewa",
+    "answer": "Mr. Subhas Sapkota was the ex-CEO and is currently a Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Subhas Sapkota?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00013",
+    "topic": "About eSewa",
+    "answer": "Mr. Roshan Lamichhane is a Board Member and Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Roshan Lamichhane?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00014",
+    "topic": "About eSewa",
+    "answer": "Mr. Yogesh Bhattarai is a Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Yogesh Bhattarai?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00015",
+    "topic": "About eSewa",
+    "answer": "Mr. Akbar Khan is a Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Akbar Khan?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00016",
+    "topic": "About eSewa",
+    "answer": "Mr. Adwait Tuladhar is a Shareholder at eSewa Pvt. Ltd.",
+    "question_variants": [
+      "Who is Adwait Tuladhar?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00017",
+    "topic": "terms_conditions",
+    "answer": "Please visit our blog: https://blog.eSewa.com.np/terms-and-conditions/\nfor detailed terms and conditions.",
+    "question_variants": [
+      "What are other terms and conditions?",
+      "Are there any further terms and conditions?",
+      "What are your usage terms?",
+      "Any additional terms to agree?",
+      "Outline supplementary terms and conditions?"
+    ],
+    "tags": [
+      "terms_and_conditions"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00018",
+    "topic": "terms_conditions",
+    "answer": "Please visit our blog at:\nhttps://blog.eSewa.com.np/terms-and-conditions/",
+    "question_variants": [
+      "Give me the link to your blog",
+      "Can you provide eSewa blog address?",
+      "Give me the website of your eSewa blog.",
+      "Give me the URL of your blog."
+    ],
+    "tags": [
+      "terms_and_conditions"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00019",
+    "topic": "About eSewa",
+    "answer": "eSewa was established in 2009 AD.",
+    "question_variants": [
+      "When was eSewa established?",
+      "Founding year of eSewa?",
+      "eSewa start date?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00020",
+    "topic": "Account Security",
+    "answer": "Tips to protect your eSewa account:\n- Use a valid mobile/email\n- Create strong password (with special characters)\n- Avoid dictionary words\n- Beware of phishing sites and emails\n- Never share login details\n- Always access via https://eSewa.com.np",
+    "question_variants": [
+      "Account security information of eSewa",
+      "How to secure eSewa account?",
+      "Security tips for eSewa?"
+    ],
+    "tags": [
+      "security"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00021",
+    "topic": "About eSewa",
+    "answer": "Mr. Jagdish Khadka is the current CEO of eSewa.",
+    "question_variants": [
+      "Who is the head of eSewa?",
+      "Who is your CEO?",
+      "I want to know about your CEO",
+      "Who is Jagdish Khadka?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00022",
+    "topic": "About eSewa",
+    "answer": "Mr. Parshuram Kunwar Chhetri is the current Chairman of eSewa.",
+    "question_variants": [
+      "Who is the Chairman of eSewa?",
+      "Name of eSewa chairman?",
+      "Who leads eSewa?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00023",
+    "topic": "About eSewa",
+    "answer": "eSewa's mission is to provide a secured, integrated, and comprehensive digital payment process to customers, banks, and merchants with high-quality service and risk management.",
+    "question_variants": [
+      "What is your mission?",
+      "What is the mission of eSewa?",
+      "eSewa mission statement?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00024",
+    "topic": "About eSewa",
+    "answer": "eSewa envisions creating a cashless economy by serving every payment sector and becoming the most preferred financial service provider in Nepal.",
+    "question_variants": [
+      "What is your vision?",
+      "What is the vision of eSewa?",
+      "eSewa future vision?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00025",
+    "topic": "About eSewa",
+    "answer": "Our core values are:\n- Innovation: Make services relevant and profitable\n- Proactiveness: Continuous improvement with accountability\n- People: Build strong work ethic and trust\n- Work Beyond Boundaries: Collaborate for impactful solutions",
+    "question_variants": [
+      "What are your values?",
+      "What are the values of eSewa?",
+      "eSewa core values?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00026",
+    "topic": "Account Security",
+    "answer": "Yes, you can surely trust the safety of transactions with eSewa.",
+    "question_variants": [
+      "Can I rely on the safety of my transactions with eSewa?",
+      "Is eSewa safe for payments?",
+      "Is eSewa transaction secure?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00027",
+    "topic": "Account Security",
+    "answer": "Yes, you can surely trust the security of eSewa.\nFor details, visit: https://blog.eSewa.com.np/information-security-policy/",
+    "question_variants": [
+      "Can I trust the security of eSewa?",
+      "Is eSewa secure to use?",
+      "Security features of eSewa?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00028",
+    "topic": "Feature Requests",
+    "answer": "Unfortunately, we do not have such feature currently.\nThank you for your suggestion. We shall implement it in the future.",
+    "question_variants": [
+      "Can I use eSewa for charity donations?",
+      "Donate to charity using eSewa?",
+      "Does eSewa support donations?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00029",
+    "topic": "About eSewa",
+    "answer": "eSewa is your convenient application for online payments to your preferred service providers—saving time, energy, and travel cost.",
+    "question_variants": [
+      "What does eSewa mean?",
+      "What is eSewa?",
+      "Can you tell me about eSewa?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00030",
+    "topic": "About eSewa",
+    "answer": "I don't have a specific age, but eSewa was established in 2009.",
+    "question_variants": [
+      "What is your age?",
+      "When were you created?",
+      "When was eSewa founded?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00031",
+    "topic": "About eSewa",
+    "answer": "Our head office is at Pulchowk, opposite Sajha Petrol Pump, Lalitpur, Nepal.\nOffice hours:\n- Sun to Thu: 9 AM – 6 PM\n- Friday: 9 AM – 5 PM",
+    "question_variants": [
+      "Where is eSewa office?",
+      "What are your office opening hours?",
+      "eSewa office time and location?"
+    ],
+    "tags": [
+      "About eSewa",
+      "Contact Info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00032",
+    "topic": "About eSewa",
+    "answer": "The owner of eSewa is F1Soft International, as eSewa is a subsidiary company.",
+    "question_variants": [
+      "Who is the owner of eSewa?",
+      "Who owns eSewa?",
+      "Who is your owner?"
+    ],
+    "tags": [
+      "About eSewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00033",
+    "topic": "About eSewa",
+    "answer": "eSewa is a subsidiary company of F1Soft International, a leading FinTech company of Nepal.",
+    "question_variants": [
+      "Who is the sponsor of eSewa?",
+      "Which company owns eSewa?",
+      "Is eSewa part of a group?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00034",
+    "topic": "About eSewa",
+    "answer": "We are happy to clarify that eSewa is not a part of Fonepay. We are a subsidiary of F1Soft International.",
+    "question_variants": [
+      "Is eSewa a part of Fonepay?",
+      "Are Fonepay and eSewa the same?",
+      "Is eSewa under Fonepay?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00035",
+    "topic": "About eSewa",
+    "answer": "Standard rates are applicable as per your telecom provider. We will notify you if any changes are made.",
+    "question_variants": [
+      "Can I use eSewa on my SIM for free?",
+      "Is eSewa usage free on mobile SIM?",
+      "Do I get charged for using eSewa on SIM?"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00036",
+    "topic": "About eSewa",
+    "answer": "We cannot definitely say whether eSewa is the best FinTech company or not, as this would require a comprehensive comparison with other companies in the industry.\nHowever, we can confidently state that eSewa is one of the best and leading FinTech companies of Nepal, and is a subsidiary of a reputed and well-established FinTech company F1Soft International.\n eSewa is an ISO 27001:2013 certified company, licensed by Nepal Rastra Bank (Central Bank of Nepal).\nAs a pioneering digital payment service provider, eSewa has been working tirelessly to create a cashless economy in Nepal.\nOur milestones include onboarding more than 400K+ merchants, 120K+ agents, 51+ Banking and Financial institutions, and many more.",
+    "question_variants": [
+      "Is eSewa the best fintech in Nepal?",
+      "Is eSewa the leading payment service provider?",
+      "Is eSewa the top wallet in Nepal?"
+    ],
+    "tags": [
+      "about_esewa",
+      "company_profile"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00037",
+    "topic": "About eSewa",
+    "answer": "We cannot definitely say whether eSewa is the best FinTech company or not, as this would require a comprehensive comparison with other companies in the industry.\nHowever, we can confidently state that eSewa is one of the best FinTech companies of Nepal, and is a subsidiary of a reputed and well-established FinTech company F1Soft International.\neSewa is an ISO 27001:2013 certified company, licensed by Nepal Rastra Bank (Central Bank of Nepal).\nAs a pioneering digital payment service provider, eSewa has been working tirelessly to create a cashless economy in Nepal.\nOur milestones include onboarding more than 400K+ merchants, 120K+ agents, 51+ Banking and Financial institutions, and many more.",
+    "question_variants": [
+      "Is eSewa the best digital wallet in Nepal?",
+      "Which is Nepal's top digital wallet?",
+      "Why is eSewa a top wallet?"
+    ],
+    "tags": [
+      "about_esewa",
+      "company_profile"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00038",
+    "topic": "About eSewa",
+    "answer": "Established in 2009, eSewa celebrated its 16th Anniversary on January 24, 2025.",
+    "question_variants": [
+      "How old is eSewa?",
+      "When did eSewa celebrate its anniversary?",
+      "What year did eSewa start?"
+    ],
+    "tags": [
+      "about_esewa",
+      "establishment"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00039",
+    "topic": "About eSewa",
+    "answer": "eSewa is Nepal's first and oldest digital payment service provider established in 2009 AD.",
+    "question_variants": [
+      "How young is eSewa?",
+      "Is eSewa a new company?",
+      "Is eSewa an old company?",
+      "How long has eSewa been in operation?"
+    ],
+    "tags": [
+      "about_esewa",
+      "establishment",
+      "esewa_establishment"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00040",
+    "topic": "About eSewa",
+    "answer": "No, eSewa was established in the late 2000s. It was established in 2009 AD.",
+    "question_variants": [
+      "Was eSewa established in the 90s?",
+      "Was eSewa founded before 2000?",
+      "Did eSewa start in the 90s?"
+    ],
+    "tags": [
+      "about_esewa",
+      "establishment"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00041",
+    "topic": "About eSewa",
+    "answer": "eSewa was established on 2009 AD and started its operations from the same year.",
+    "question_variants": [
+      "When did eSewa start its operations?",
+      "When did eSewa begin?",
+      "eSewa operations start date?"
+    ],
+    "tags": [
+      "about_esewa",
+      "establishment"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00042",
+    "topic": "About eSewa",
+    "answer": "eSewa is a digital wallet that ensures real-time, secure, and instant payments to various merchants.\nWith eSewa, you can:\n- Pay utility bills (NEA, Khanepani, etc.)\n- Recharge mobile\n- Pay internet bill\n- Book airline, bus, and movie tickets\n- Transfer money to bank\n- Scan & pay merchants\n- Get cashback and reward points on transactions",
+    "question_variants": [
+      "eSewa",
+      "eSewa company",
+      "About eSewa"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00043",
+    "topic": "about esewa",
+    "answer": "eSewa was established in 2009 and is licensed by Nepal Rastra Bank as a Payment Service Provider.",
+    "question_variants": [
+      "When was eSewa developed?",
+      "Who founded eSewa?",
+      "eSewa establishment year"
+    ],
+    "tags": [
+      "about esewa",
+      "established",
+      "license"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00044",
+    "topic": "About eSewa",
+    "answer": "eSewa is a leading digital wallet and payment service provider in Nepal.",
+    "question_variants": [
+      "Who is eSewa?",
+      "About eSewa",
+      "eSewa identity"
+    ],
+    "tags": [
+      "about_esewa"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00045",
+    "topic": "about_esewa",
+    "answer": "The core values of eSewa can be viewed on our blog:\nhttps://blog.eSewa.com.np/about-eSewa/",
+    "question_variants": [
+      "What are the core values of eSewa?",
+      "eSewa core values",
+      "Where can I read about eSewa's values?"
+    ],
+    "tags": [
+      "about_esewa",
+      "company_info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00046",
+    "topic": "about_esewa",
+    "answer": "As of Chaitra 2080 BS, there are 371,438 merchants in eSewa, and the number is growing.",
+    "question_variants": [
+      "How many merchants are there in eSewa?",
+      "eSewa merchant count",
+      "Current number of merchants in eSewa"
+    ],
+    "tags": [
+      "about_esewa",
+      "merchant_info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00047",
+    "topic": "about_esewa",
+    "answer": "There are over 120,000 agents associated with eSewa, and the number is growing.",
+    "question_variants": [
+      "How many agents are there in eSewa?",
+      "eSewa agents",
+      "Total eSewa agents"
+    ],
+    "tags": [
+      "about_esewa",
+      "agent_info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00048",
+    "topic": "about_esewa",
+    "answer": "As of Chaitra 2080 BS, there are 371,438 merchants in eSewa and the number keeps growing.",
+    "question_variants": [
+      "How many merchants are there in eSewa?",
+      "What's the total number of eSewa merchants?",
+      "eSewa merchant count"
+    ],
+    "tags": [
+      "about_esewa",
+      "merchant_info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00049",
+    "topic": "about_esewa",
+    "answer": "To upgrade to an eSewa agent:\n1. Type 'POINT' in your SMS and send it to 32121 or 32131 from your registered eSewa number.\n2. Our support team will contact you within 24–48 working hours.\nYou can also contact our agent at +9773213132131.",
+    "question_variants": [
+      "I wish to be an agent, how to be one?",
+      "How to upgrade myself to an agent?",
+      "Steps to upgrade to an agent?",
+      "Agent upgrade process in eSewa"
+    ],
+    "tags": [
+      "about_esewa",
+      "agent_info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00050",
+    "topic": "Settlement & Banking",
+    "answer": "eSewa has duly appointed an 'A' class bank for all settlement related to transactions.",
+    "question_variants": [
+      "Settlement bank of eSewa?",
+      "Which is the settlement bank of eSewa?",
+      "Who is the settlement bank for eSewa?"
+    ],
+    "tags": [
+      "about_esewa",
+      "settlement",
+      "banking"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00051",
+    "topic": "Settlement & Banking",
+    "answer": "No, eSewa is not a bank.\neSewa is a payment service provider licensed by Nepal Rastra Bank (NRB).",
+    "question_variants": [
+      "Is eSewa a bank?",
+      "eSewa a bank?",
+      "Is eSewa a financial institution?"
+    ],
+    "tags": [
+      "about_esewa",
+      "banking",
+      "license"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00052",
+    "topic": "About eSewa",
+    "answer": "eSewa has been recognized for its contributions to Nepal's digital landscape with numerous awards and accolades. Notable highlights:\n- Electronic Recharge Provider: Nepal Telecom\n- Red Herring Award: 2012\n- Best Technology Innovation Award: Ministry of Information and Technology, 2013\n- Karabor Young Entrepreneur of the Year: 2018\n- ICT Entrepreneur Award: 2018\n- Payment Excellence Award: VISA, 2023\n- Awarded by Nepal Rastra Bank: 2023 (15 years of excellence)",
+    "question_variants": [
+      "Awards and accolades received by eSewa.",
+      "What awards has eSewa won?",
+      "List of awards received by eSewa.",
+      "Has eSewa won any awards?"
+    ],
+    "tags": [
+      "about_esewa",
+      "awards"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00053",
+    "topic": "About eSewa",
+    "answer": "eSewa is a digital wallet platform. While not a remittance company, it offers the option to receive international money transfers directly into your eSewa wallet.",
+    "question_variants": [
+      "Is eSewa a remittance company or a wallet company?",
+      "Is eSewa a digital wallet or a remittance provider?"
+    ],
+    "tags": [
+      "about_esewa",
+      "wallet_info"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00054",
+    "topic": "About eSewa",
+    "answer": "Our core purpose is to democratize financial services to bring every individual and entity into the mainstream economy for inclusive growth.",
+    "question_variants": [
+      "eSewa Core Purpose",
+      "What is the purpose of eSewa?",
+      "Core mission of eSewa"
+    ],
+    "tags": [
+      "about_esewa",
+      "core_purpose"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00055",
+    "topic": "About eSewa",
+    "answer": "Our vision is to foster a trusted digital financial ecosystem that empowers generations.",
+    "question_variants": [
+      "eSewa Vision",
+      "What is the vision of eSewa?"
+    ],
+    "tags": [
+      "about_esewa",
+      "vision"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00056",
+    "topic": "About eSewa",
+    "answer": "Our mission is to provide secured and simplified digital financial solutions.",
+    "question_variants": [
+      "eSewa Mission",
+      "What is the mission of eSewa?"
+    ],
+    "tags": [
+      "about_esewa",
+      "mission"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00057",
+    "topic": "General Information",
+    "answer": "eSewa is a Payment Service Provider (PSP),\nnot a bank.",
+    "question_variants": [
+      "Is eSewa a bank?",
+      "Does eSewa provide banking services?",
+      "Is eSewa a financial institution?"
+    ],
+    "tags": [
+      "PSP",
+      "non_bank"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00058",
+    "topic": "General Information",
+    "answer": "eSewa does not issue debit or credit cards.",
+    "question_variants": [
+      "Can I get a debit card from eSewa?",
+      "Does eSewa offer credit cards?",
+      "Is there an eSewa card?"
+    ],
+    "tags": [
+      "cards",
+      "financial_services"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00059",
+    "topic": "General Information",
+    "answer": "eSewa is a digital wallet and payment gateway,\nnot a traditional bank.",
+    "question_variants": [
+      "Is eSewa a payment gateway or a bank?",
+      "Does eSewa offer traditional banking services?",
+      "Is eSewa a digital wallet or bank?"
+    ],
+    "tags": [
+      "digital_wallet",
+      "banking"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00060",
+    "topic": "Savings Account Availability",
+    "answer": "eSewa is NOT a bank and does not provide savings accounts.",
+    "question_variants": [
+      "Does eSewa provide interest-bearing savings accounts?",
+      "Is there any savings account in eSewa?",
+      "Can I open a savings account with eSewa?"
+    ],
+    "tags": [
+      "banking",
+      "savings"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00061",
+    "topic": "Branch Information",
+    "answer": "Yes, eSewa works all over Nepal, not just in Kathmandu.\nIt provides services nationwide, allowing users from various regions to access and use the digital payment platform.\nUsers from other countries can also use eSewa for transactions, bill payments, and more.",
+    "question_variants": [
+      "Does eSewa work outside Kathmandu?",
+      "Can I use eSewa from anywhere in Nepal?",
+      "Is eSewa available in my city?"
+    ],
+    "tags": [
+      "Location",
+      "Branch Information"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00062",
+    "topic": "eSewa Benefits",
+    "answer": "eSewa, as the pioneer of digital payments in Nepal, is a trusted and reliable platform for all your digital transactions.\n• With a rich history of innovation, we offer a wide range of services, from paying utility bills to school fees, from buying bus tickets to airlines and transferring money, making your life easier by providing a one-stop solution for all your payment needs.\n• Moreover, eSewa is not just a digital wallet, it's an investment in your financial future. Our robust security measures ensure your transactions are safe and secure, making eSewa the ideal choice for digital payments in Nepal.",
+    "question_variants": [
+      "Why should I use your product?",
+      "What are the benefits of using eSewa?",
+      "What are the advantages of using eSewa?",
+      "Why should I use eSewa?",
+      "Why is eSewa the best?",
+      "Is eSewa a good company?",
+      "Is eSewa the best company in Nepal?",
+      "Tell me why should I use eSewa?",
+      "Give me a good reason to use eSewa.",
+      "Why should I choose eSewa as opposed to other wallets?",
+      "Why choose eSewa vs others?",
+      "Why should I choose eSewa compared to other PSP's in Nepal?"
+    ],
+    "tags": [
+      "product_benefits",
+      "why_esewa",
+      "security",
+      "esewa_advantages"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00063",
+    "topic": "eSewa Availability",
+    "answer": "Yes, you can use eSewa from Bhairahawa.\nYou can use eSewa from anywhere around the country.",
+    "question_variants": [
+      "Can I use eSewa from Bhairahawa?",
+      "Is eSewa available in Bhairahawa?",
+      "Can I use eSewa outside Kathmandu?"
+    ],
+    "tags": [
+      "location",
+      "general"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  },
+  {
+    "id": "group_00064",
+    "topic": "official links",
+    "answer": "eSewa official websites:\n• Main platform: https://esewa.com.np/\n• Official blog: https://blog.esewa.com.np/\nYou can access services, offers, updates, and support via these official channels.",
+    "question_variants": [
+      "What is the official website of eSewa?",
+      "Where can I find the official eSewa site?",
+      "eSewa official link?",
+      "URL for eSewa website?",
+      "Where is eSewa blog located?",
+      "Official eSewa blog link",
+      "Go to blog.esewa.com.np — is that official?",
+      "How to access eSewa blog?",
+      "eSewa blog address?",
+      "Is blog.esewa.com.np an official site?"
+    ],
+    "tags": [
+      "links",
+      "website",
+      "official"
+    ],
+    "keywords": [
+      "about_esewa"
+    ]
+  }
+]

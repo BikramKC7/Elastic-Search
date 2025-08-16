@@ -1,0 +1,112 @@
+[
+  {
+    "id": "SP56780",
+    "user_id": "U10001",
+    "type": "saved_payment",
+    "template_name": "Internet Bill - WorldLink",
+    "payee_name": "Kathmandu Upatyaka Khanepani Limited",
+    "amount": 3256,
+    "category": "Water",
+    "description": "Monthly subscription",
+    "created_at": "2025-10-09T22:48:11Z"
+  },
+  {
+    "id": "SP56781",
+    "user_id": "U10001",
+    "type": "saved_payment",
+    "template_name": "Bikram",
+    "payee_name": "bikram",
+    "amount": 2204,
+    "category": "Internet",
+    "description": "Monthly bill payment",
+    "created_at": "2025-08-01T15:05:44Z"
+  },
+  {
+    "id": "SP56782",
+    "user_id": "U10004",
+    "type": "saved_payment",
+    "template_name": "Water Bill - KUKL",
+    "payee_name": "Kathmandu Upatyaka Khanepani Limited",
+    "amount": 4167,
+    "category": "Internet",
+    "description": "Monthly subscription",
+    "created_at": "2025-11-27T08:32:12Z"
+  },
+  {
+    "id": "SP56783",
+    "user_id": "U10005",
+    "type": "saved_payment",
+    "template_name": "Water Bill - KUKL",
+    "payee_name": "WorldLink Communications",
+    "amount": 2494,
+    "category": "Utility",
+    "description": "Monthly subscription",
+    "created_at": "2025-11-16T11:00:15Z"
+  },
+  {
+    "id": "SP56784",
+    "user_id": "U10005",
+    "type": "saved_payment",
+    "template_name": "Electricity Bill - NEA",
+    "payee_name": "Nepal Electricity Authority",
+    "amount": 806,
+    "category": "Water",
+    "description": "Monthly bill payment",
+    "created_at": "2025-08-26T21:59:41Z"
+  },
+  {
+    "id": "SP56785",
+    "user_id": "U10004",
+    "type": "saved_payment",
+    "template_name": "Internet Bill - WorldLink",
+    "payee_name": "Kathmandu Upatyaka Khanepani Limited",
+    "amount": 1909,
+    "category": "Utility",
+    "description": "Monthly bill payment",
+    "created_at": "2025-01-10T10:05:47Z"
+  },
+  {
+    "id": "SP56786",
+    "user_id": "U10004",
+    "type": "saved_payment",
+    "template_name": "Electricity Bill - NEA",
+    "payee_name": "WorldLink Communications",
+    "amount": 3348,
+    "category": "Water",
+    "description": "Monthly bill payment",
+    "created_at": "2025-04-09T10:14:28Z"
+  },
+  {
+    "id": "SP56787",
+    "user_id": "U10004",
+    "type": "saved_payment",
+    "template_name": "Electricity Bill - NEA",
+    "payee_name": "Kathmandu Upatyaka Khanepani Limited",
+    "amount": 4947,
+    "category": "Water",
+    "description": "Monthly bill payment",
+    "created_at": "2025-10-04T12:08:18Z"
+  },
+  {
+    "id": "SP56788",
+    "user_id": "U10003",
+    "type": "saved_payment",
+    "template_name": "Electricity Bill - NEA",
+    "payee_name": "Kathmandu Upatyaka Khanepani Limited",
+    "amount": 4585,
+    "category": "Water",
+    "description": "Monthly bill payment",
+    "created_at": "2025-12-17T15:32:29Z"
+  },
+  {
+    "id": "SP56789",
+    "user_id": "U10005",
+    "type": "saved_payment",
+    "template_name": "Internet Bill - WorldLink",
+    "payee_name": "Kathmandu Upatyaka Khanepani Limited",
+    "amount": 1954,
+    "category": "Water",
+    "description": "Monthly subscription",
+    "created_at": "2025-04-11T19:14:24Z"
+  }
+]

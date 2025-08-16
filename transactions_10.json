@@ -1,0 +1,162 @@
+[
+  {
+    "id": "T123450",
+    "user_id": "U10001",
+    "type": "transaction",
+    "amount": 423,
+    "currency": "NPR",
+    "date": "2025-01-15T10:11:06Z",
+    "merchant_name": "Nepal Electricity Authority",
+    "description": "Internet bill payment",
+    "category": "Grocery",
+    "status": "failed",
+    "properties": {
+      "service_name": "daraz",
+      "ip": "10.14.195.184"
+    }
+  },
+  {
+    "id": "T123451",
+    "user_id": "U10005",
+    "type": "transaction",
+    "amount": 3362,
+    "currency": "NPR",
+    "date": "2025-11-19T07:48:05Z",
+    "merchant_name": "Khanal Store",
+    "description": "Internet bill payment",
+    "category": "Grocery",
+    "status": "pending",
+    "properties": {
+      "service_name": "nea",
+      "ip": "10.14.195.243"
+    }
+  },
+  {
+    "id": "T123452",
+    "user_id": "U10001",
+    "type": "transaction",
+    "amount": 1297,
+    "currency": "NPR",
+    "date": "2025-12-08T12:11:22Z",
+    "merchant_name": "Khanal Store",
+    "description": "Electricity bill payment",
+    "category": "Utility",
+    "status": "failed",
+    "properties": {
+      "service_name": "nea",
+      "ip": "10.14.195.59"
+    }
+  },
+  {
+    "id": "T123453",
+    "user_id": "U10003",
+    "type": "transaction",
+    "amount": 4480,
+    "currency": "NPR",
+    "date": "2025-05-17T15:25:23Z",
+    "merchant_name": "Nepal Electricity Authority",
+    "description": "Grocery shopping",
+    "category": "Internet",
+    "status": "pending",
+    "properties": {
+      "service_name": "localstore",
+      "ip": "10.14.195.123"
+    }
+  },
+  {
+    "id": "T123454",
+    "user_id": "U10003",
+    "type": "transaction",
+    "amount": 2569,
+    "currency": "NPR",
+    "date": "2025-06-26T14:11:22Z",
+    "merchant_name": "WorldLink",
+    "description": "Grocery shopping",
+    "category": "Grocery",
+    "status": "failed",
+    "properties": {
+      "service_name": "worldlink",
+      "ip": "10.14.195.190"
+    }
+  },
+  {
+    "id": "T123455",
+    "user_id": "U10003",
+    "type": "transaction",
+    "amount": 1936,
+    "currency": "NPR",
+    "date": "2025-05-14T20:07:51Z",
+    "merchant_name": "WorldLink",
+    "description": "Internet bill payment",
+    "category": "Shopping",
+    "status": "failed",
+    "properties": {
+      "service_name": "nea",
+      "ip": "10.14.195.72"
+    }
+  },
+  {
+    "id": "T123456",
+    "user_id": "U10004",
+    "type": "transaction",
+    "amount": 404,
+    "currency": "NPR",
+    "date": "2025-12-16T01:17:25Z",
+    "merchant_name": "WorldLink",
+    "description": "Grocery shopping",
+    "category": "Utility",
+    "status": "failed",
+    "properties": {
+      "service_name": "localstore",
+      "ip": "10.14.195.151"
+    }
+  },
+  {
+    "id": "T123457",
+    "user_id": "U10001",
+    "type": "transaction",
+    "amount": 3508,
+    "currency": "NPR",
+    "date": "2025-03-06T23:57:04Z",
+    "merchant_name": "Nepal Electricity Authority",
+    "description": "Internet bill payment",
+    "category": "Grocery",
+    "status": "pending",
+    "properties": {
+      "service_name": "localstore",
+      "ip": "10.14.195.184"
+    }
+  },
+  {
+    "id": "T123458",
+    "user_id": "U10005",
+    "type": "transaction",
+    "amount": 3540,
+    "currency": "NPR",
+    "date": "2025-03-09T02:17:01Z",
+    "merchant_name": "WorldLink",
+    "description": "Grocery shopping",
+    "category": "Shopping",
+    "status": "failed",
+    "properties": {
+      "service_name": "worldlink",
+      "ip": "10.14.195.40"
+    }
+  },
+  {
+    "id": "T123459",
+    "user_id": "U10001",
+    "type": "transaction",
+    "amount": 4946,
+    "currency": "NPR",
+    "date": "2025-06-07T02:02:32Z",
+    "merchant_name": "Bikram",
+    "description": "Online purchase",
+    "category": "Grocery",
+    "status": "success",
+    "properties": {
+      "service_name": "worldlink",
+      "ip": "10.14.195.219"
+    }
+  }
+]

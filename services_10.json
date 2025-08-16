@@ -1,0 +1,92 @@
+[
+  {
+    "id": "SVC1000",
+    "type": "service",
+    "title": "How to top up your mobile using eSewa?",
+    "content": "Choose Movies, select seats, pay and confirm.",
+    "category": "Mobile Recharge",
+    "language": "en",
+    "updated_at": "2025-08-13T23:49:03Z"
+  },
+  {
+    "id": "SVC1001",
+    "type": "service",
+    "title": "How to transfer money to bank?",
+    "content": "Select Bank Transfer, enter bank details, confirm and pay.",
+    "category": "Utility",
+    "language": "en",
+    "updated_at": "2025-07-29T03:33:28Z"
+  },
+  {
+    "id": "SVC1002",
+    "type": "service",
+    "title": "How to transfer money to bank?",
+    "content": "Select Bank Transfer, enter bank details, confirm and pay.",
+    "category": "Mobile Recharge",
+    "language": "en",
+    "updated_at": "2025-01-09T00:33:57Z"
+  },
+  {
+    "id": "SVC1003",
+    "type": "service",
+    "title": "How to pay electricity bills using eSewa?",
+    "content": "Select Bank Transfer, enter bank details, confirm and pay.",
+    "category": "Utility",
+    "language": "en",
+    "updated_at": "2025-04-08T07:26:30Z"
+  },
+  {
+    "id": "SVC1004",
+    "type": "service",
+    "title": "How to pay electricity bills using eSewa?",
+    "content": "Go to Electricity Payment, select provider, enter details and confirm.",
+    "category": "Bank Transfer",
+    "language": "en",
+    "updated_at": "2025-08-04T04:57:36Z"
+  },
+  {
+    "id": "SVC1005",
+    "type": "service",
+    "title": "How to pay electricity bills using eSewa?",
+    "content": "Login to your eSewa account, go to Mobile Top-up, enter details and confirm.",
+    "category": "Movie Ticket",
+    "language": "en",
+    "updated_at": "2025-02-07T14:12:29Z"
+  },
+  {
+    "id": "SVC1006",
+    "type": "service",
+    "title": "How to top up your mobile using eSewa?",
+    "content": "Login to your eSewa account, go to Mobile Top-up, enter details and confirm.",
+    "category": "Mobile Recharge",
+    "language": "en",
+    "updated_at": "2025-12-06T08:03:30Z"
+  },
+  {
+    "id": "SVC1007",
+    "type": "service",
+    "title": "How to top up your mobile using eSewa?",
+    "content": "Select Bank Transfer, enter bank details, confirm and pay.",
+    "category": "Utility",
+    "language": "en",
+    "updated_at": "2025-07-12T16:01:43Z"
+  },
+  {
+    "id": "SVC1008",
+    "type": "service",
+    "title": "How to transfer money to bank?",
+    "content": "Select Bank Transfer, enter bank details, confirm and pay.",
+    "category": "Mobile Recharge",
+    "language": "en",
+    "updated_at": "2025-05-02T08:11:02Z"
+  },
+  {
+    "id": "SVC1009",
+    "type": "service",
+    "title": "How to buy a movie ticket?",
+    "content": "Choose Movies, select seats, pay and confirm.",
+    "category": "Bank Transfer",
+    "language": "en",
+    "updated_at": "2025-11-09T17:53:07Z"
+  }
+]
